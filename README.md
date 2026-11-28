@@ -1,12 +1,19 @@
-# Hi, Ksueh here👋
+# Hi, Ksueh here, 👋
 
-I build tools for storytellers and artists. Right now that's **PreViz**, an Android app that turns storyboards into animatics.
+A multimedia artist and developer. I draw, animate, make music and sound, and build the tools I wish I had. Right now that's **PreViz**, an Android app that turns storyboards into animatics.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/urnedksueh)
 
-### Things I work with
-[![Skills](https://skillicons.dev/icons?i=kotlin,androidstudio,git,github,ai)](https://skillicons.dev)
+### Code and game dev
+[![Code](https://skillicons.dev/icons?i=kotlin,js,cs,godot,androidstudio,git,github)](https://skillicons.dev)
+
+### Art, animation and audio
+[![Art](https://skillicons.dev/icons?i=blender,ai)](https://skillicons.dev)
+
+![Adobe Animate](https://img.shields.io/badge/Adobe%20Animate-9A0000?style=for-the-badge)
+![Ableton Live](https://img.shields.io/badge/Ableton%20Live-000000?style=for-the-badge&logo=abletonlive&logoColor=white)
+![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge&logo=audacity&logoColor=white)
 
 ### Currently
 - Building [PreViz](https://github.com/UrnedKsueh/PreViz)
-- Learning more Android and Jetpack Compose
+- Making art, animation and music on the side
