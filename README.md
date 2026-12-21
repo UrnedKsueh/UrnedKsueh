@@ -1,6 +1,6 @@
 # Hi, Ksueh here, 👋
 
-A multimedia artist and developer. I draw, animate, make music and sound, and build the tools I wish I had. Right now that's **PreViz**, an Android app that turns storyboards into animatics.
+A multimedia artist and developer. I draw, animate, make music and sound, and building a full mobile creative suite one at a time.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/urnedksueh)
 
