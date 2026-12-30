@@ -13,7 +13,3 @@ A multimedia artist and developer. I draw, animate, make music and sound, and bu
 ![Adobe Animate](https://img.shields.io/badge/Adobe%20Animate-9A0000?style=for-the-badge)
 ![Ableton Live](https://img.shields.io/badge/Ableton%20Live-000000?style=for-the-badge&logo=abletonlive&logoColor=white)
 ![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge&logo=audacity&logoColor=white)
-
-### Currently
-- Building [PreViz](https://github.com/UrnedKsueh/PreViz)
-- Making art, animation and music on the side
